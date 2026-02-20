@@ -1,0 +1,7 @@
+#!/bin/bash -e
+# Activate the Conda environment
+source /home/s/sc/scmg/miniconda3/bin/activate venv
+
+PYTHONPATH=~/notifications_frontend:$PYTHONPATH \
+exec gunicorn -b unix:/srv/apps/$(whoami)/strawberrycreek.org.sock \
+--log-file - app.wsgi:application

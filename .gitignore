@@ -1,0 +1,28 @@
+
+.env
+.nfs*
+email_alerts.log*
+
+
+run
+db.sqlite3
+base/migrations/0007_remove_alertevent_data_load_status_and_more.py
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore DBs and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Ignore specific files
+get_creek_data.log
+
+base/migrations/0005_alertevent.py
+base/migrations/0006_rename_rain_pause_applied_alertevent_rain_pause_and_more.py
+      
+
+db.sqlite3-shm
+db.sqlite3-wal

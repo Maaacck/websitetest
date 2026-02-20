@@ -1,0 +1,22 @@
+{"sites":
+[
+    {
+        "id": "SCNF010",
+        "name": "Wickson Foot Bridge",
+        "organization": "University of California, Berkeley",
+        "location": {"latitude": 37.87251, "longitude": -122.26199}
+    },
+    {
+        "id": "RG01",
+        "name": "Commerce Circle",
+        "organization": "Rock Leaf Water Environmental",
+        "location": {"latitude": 45.09833, "longitude": -93.26581}
+    },
+    {
+        "id": "WQ01",
+        "name": "Orono Lake",
+        "organization": "Rock Leaf Water Environmental",
+        "location": {"latitude": 45.31375, "longitude": -93.60328}
+    }
+
+]}

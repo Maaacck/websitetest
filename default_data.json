@@ -1,0 +1,2490 @@
+[
+{
+  "model": "auth.permission",
+  "pk": 1,
+  "fields": {
+    "name": "Can add log entry",
+    "content_type": 1,
+    "codename": "add_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 2,
+  "fields": {
+    "name": "Can change log entry",
+    "content_type": 1,
+    "codename": "change_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 3,
+  "fields": {
+    "name": "Can delete log entry",
+    "content_type": 1,
+    "codename": "delete_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 4,
+  "fields": {
+    "name": "Can view log entry",
+    "content_type": 1,
+    "codename": "view_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 5,
+  "fields": {
+    "name": "Can add permission",
+    "content_type": 2,
+    "codename": "add_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 6,
+  "fields": {
+    "name": "Can change permission",
+    "content_type": 2,
+    "codename": "change_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 7,
+  "fields": {
+    "name": "Can delete permission",
+    "content_type": 2,
+    "codename": "delete_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 8,
+  "fields": {
+    "name": "Can view permission",
+    "content_type": 2,
+    "codename": "view_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 9,
+  "fields": {
+    "name": "Can add group",
+    "content_type": 3,
+    "codename": "add_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 10,
+  "fields": {
+    "name": "Can change group",
+    "content_type": 3,
+    "codename": "change_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 11,
+  "fields": {
+    "name": "Can delete group",
+    "content_type": 3,
+    "codename": "delete_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 12,
+  "fields": {
+    "name": "Can view group",
+    "content_type": 3,
+    "codename": "view_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 13,
+  "fields": {
+    "name": "Can add user",
+    "content_type": 4,
+    "codename": "add_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 14,
+  "fields": {
+    "name": "Can change user",
+    "content_type": 4,
+    "codename": "change_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 15,
+  "fields": {
+    "name": "Can delete user",
+    "content_type": 4,
+    "codename": "delete_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 16,
+  "fields": {
+    "name": "Can view user",
+    "content_type": 4,
+    "codename": "view_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 17,
+  "fields": {
+    "name": "Can add content type",
+    "content_type": 5,
+    "codename": "add_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 18,
+  "fields": {
+    "name": "Can change content type",
+    "content_type": 5,
+    "codename": "change_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 19,
+  "fields": {
+    "name": "Can delete content type",
+    "content_type": 5,
+    "codename": "delete_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 20,
+  "fields": {
+    "name": "Can view content type",
+    "content_type": 5,
+    "codename": "view_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 21,
+  "fields": {
+    "name": "Can add session",
+    "content_type": 6,
+    "codename": "add_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 22,
+  "fields": {
+    "name": "Can change session",
+    "content_type": 6,
+    "codename": "change_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 23,
+  "fields": {
+    "name": "Can delete session",
+    "content_type": 6,
+    "codename": "delete_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 24,
+  "fields": {
+    "name": "Can view session",
+    "content_type": 6,
+    "codename": "view_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 25,
+  "fields": {
+    "name": "Can add Sensor Details Process",
+    "content_type": 7,
+    "codename": "add_sensordetailsprocesses"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 26,
+  "fields": {
+    "name": "Can change Sensor Details Process",
+    "content_type": 7,
+    "codename": "change_sensordetailsprocesses"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 27,
+  "fields": {
+    "name": "Can delete Sensor Details Process",
+    "content_type": 7,
+    "codename": "delete_sensordetailsprocesses"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 28,
+  "fields": {
+    "name": "Can view Sensor Details Process",
+    "content_type": 7,
+    "codename": "view_sensordetailsprocesses"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 29,
+  "fields": {
+    "name": "Can add alert event",
+    "content_type": 8,
+    "codename": "add_alertevent"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 30,
+  "fields": {
+    "name": "Can change alert event",
+    "content_type": 8,
+    "codename": "change_alertevent"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 31,
+  "fields": {
+    "name": "Can delete alert event",
+    "content_type": 8,
+    "codename": "delete_alertevent"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 32,
+  "fields": {
+    "name": "Can view alert event",
+    "content_type": 8,
+    "codename": "view_alertevent"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 33,
+  "fields": {
+    "name": "Can add sensor details",
+    "content_type": 9,
+    "codename": "add_sensordetails"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 34,
+  "fields": {
+    "name": "Can change sensor details",
+    "content_type": 9,
+    "codename": "change_sensordetails"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 35,
+  "fields": {
+    "name": "Can delete sensor details",
+    "content_type": 9,
+    "codename": "delete_sensordetails"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 36,
+  "fields": {
+    "name": "Can view sensor details",
+    "content_type": 9,
+    "codename": "view_sensordetails"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 37,
+  "fields": {
+    "name": "Can add moving threshold",
+    "content_type": 10,
+    "codename": "add_movingthreshold"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 38,
+  "fields": {
+    "name": "Can change moving threshold",
+    "content_type": 10,
+    "codename": "change_movingthreshold"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 39,
+  "fields": {
+    "name": "Can delete moving threshold",
+    "content_type": 10,
+    "codename": "delete_movingthreshold"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 40,
+  "fields": {
+    "name": "Can view moving threshold",
+    "content_type": 10,
+    "codename": "view_movingthreshold"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 41,
+  "fields": {
+    "name": "Can add advanced alert",
+    "content_type": 11,
+    "codename": "add_advancedalert"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 42,
+  "fields": {
+    "name": "Can change advanced alert",
+    "content_type": 11,
+    "codename": "change_advancedalert"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 43,
+  "fields": {
+    "name": "Can delete advanced alert",
+    "content_type": 11,
+    "codename": "delete_advancedalert"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 44,
+  "fields": {
+    "name": "Can view advanced alert",
+    "content_type": 11,
+    "codename": "view_advancedalert"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 45,
+  "fields": {
+    "name": "Can add static threshold",
+    "content_type": 12,
+    "codename": "add_staticthreshold"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 46,
+  "fields": {
+    "name": "Can change static threshold",
+    "content_type": 12,
+    "codename": "change_staticthreshold"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 47,
+  "fields": {
+    "name": "Can delete static threshold",
+    "content_type": 12,
+    "codename": "delete_staticthreshold"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 48,
+  "fields": {
+    "name": "Can view static threshold",
+    "content_type": 12,
+    "codename": "view_staticthreshold"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 49,
+  "fields": {
+    "name": "Can add access attempt",
+    "content_type": 13,
+    "codename": "add_accessattempt"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 50,
+  "fields": {
+    "name": "Can change access attempt",
+    "content_type": 13,
+    "codename": "change_accessattempt"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 51,
+  "fields": {
+    "name": "Can delete access attempt",
+    "content_type": 13,
+    "codename": "delete_accessattempt"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 52,
+  "fields": {
+    "name": "Can view access attempt",
+    "content_type": 13,
+    "codename": "view_accessattempt"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 53,
+  "fields": {
+    "name": "Can add access log",
+    "content_type": 14,
+    "codename": "add_accesslog"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 54,
+  "fields": {
+    "name": "Can change access log",
+    "content_type": 14,
+    "codename": "change_accesslog"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 55,
+  "fields": {
+    "name": "Can delete access log",
+    "content_type": 14,
+    "codename": "delete_accesslog"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 56,
+  "fields": {
+    "name": "Can view access log",
+    "content_type": 14,
+    "codename": "view_accesslog"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 57,
+  "fields": {
+    "name": "Can add access failure",
+    "content_type": 15,
+    "codename": "add_accessfailurelog"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 58,
+  "fields": {
+    "name": "Can change access failure",
+    "content_type": 15,
+    "codename": "change_accessfailurelog"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 59,
+  "fields": {
+    "name": "Can delete access failure",
+    "content_type": 15,
+    "codename": "delete_accessfailurelog"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 60,
+  "fields": {
+    "name": "Can view access failure",
+    "content_type": 15,
+    "codename": "view_accessfailurelog"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 61,
+  "fields": {
+    "name": "Can add Token",
+    "content_type": 16,
+    "codename": "add_token"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 62,
+  "fields": {
+    "name": "Can change Token",
+    "content_type": 16,
+    "codename": "change_token"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 63,
+  "fields": {
+    "name": "Can delete Token",
+    "content_type": 16,
+    "codename": "delete_token"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 64,
+  "fields": {
+    "name": "Can view Token",
+    "content_type": 16,
+    "codename": "view_token"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 65,
+  "fields": {
+    "name": "Can add Token",
+    "content_type": 17,
+    "codename": "add_tokenproxy"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 66,
+  "fields": {
+    "name": "Can change Token",
+    "content_type": 17,
+    "codename": "change_tokenproxy"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 67,
+  "fields": {
+    "name": "Can delete Token",
+    "content_type": 17,
+    "codename": "delete_tokenproxy"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 68,
+  "fields": {
+    "name": "Can view Token",
+    "content_type": 17,
+    "codename": "view_tokenproxy"
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 1,
+  "fields": {
+    "name": "EH&",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 2,
+  "fields": {
+    "name": "EH&S",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 3,
+  "fields": {
+    "name": "Rock Leaf Water",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 4,
+  "fields": {
+    "name": "Background Alerts",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$870000$x1oqSEmX3LHfX2SBWRkHQ4$wF3B0I6osrDyCnxdy3z961Q9kWbpxHv0jS9mN9v4htQ=",
+    "last_login": "2025-06-15T22:15:38.824Z",
+    "is_superuser": true,
+    "username": "marbles",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-06-12T06:51:06.941Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 6,
+  "fields": {
+    "password": "pbkdf2_sha256$870000$vZm3rNAREAbrzm0ydjiRjh$I4Hmc9xXBG3YQDz8wmS6qHpfPucUPoPrPMtbc9Iw5mE=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "kevin-keller",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-06-13T15:57:42.906Z",
+    "groups": [
+      2
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 7,
+  "fields": {
+    "password": "pbkdf2_sha256$870000$aRmWLNkYkCzumNGxfvrqD0$0HtY8tYDPHS+2AB43KchA2hDcIE0ElVLG9nqz82jTZw=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "sharon-harichandran",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-06-13T15:57:43.707Z",
+    "groups": [
+      2
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 8,
+  "fields": {
+    "password": "pbkdf2_sha256$870000$KbswyMcbGQECYEg6cyLw5w$X1OcZZyN4c6UM6BLEGukxynsYNtmsVI2sndkfD+Vy88=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "miranda-monge",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-06-13T15:57:44.375Z",
+    "groups": [
+      2
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 9,
+  "fields": {
+    "password": "pbkdf2_sha256$870000$0ClTpw543KqR4FZbag1sf3$AI9WPslfU5qfPqLrICSLYAzmbDPc4PH96UEC7khV8uI=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "tim-pine",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-06-13T15:57:45.122Z",
+    "groups": [
+      2
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 10,
+  "fields": {
+    "password": "pbkdf2_sha256$870000$xFDtzdok9RHXCVfKZ1o9X3$JwPdznVnrCpI9CxRZJSumTGZRNUS6iforQjQkVoMowU=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "brian_jastram",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-06-13T15:59:19.473Z",
+    "groups": [
+      3
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 1,
+  "fields": {
+    "app_label": "admin",
+    "model": "logentry"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 2,
+  "fields": {
+    "app_label": "auth",
+    "model": "permission"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 3,
+  "fields": {
+    "app_label": "auth",
+    "model": "group"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 4,
+  "fields": {
+    "app_label": "auth",
+    "model": "user"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 5,
+  "fields": {
+    "app_label": "contenttypes",
+    "model": "contenttype"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 6,
+  "fields": {
+    "app_label": "sessions",
+    "model": "session"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 7,
+  "fields": {
+    "app_label": "base",
+    "model": "sensordetailsprocesses"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 8,
+  "fields": {
+    "app_label": "base",
+    "model": "alertevent"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 9,
+  "fields": {
+    "app_label": "base",
+    "model": "sensordetails"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 10,
+  "fields": {
+    "app_label": "base",
+    "model": "movingthreshold"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 11,
+  "fields": {
+    "app_label": "base",
+    "model": "advancedalert"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 12,
+  "fields": {
+    "app_label": "base",
+    "model": "staticthreshold"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 13,
+  "fields": {
+    "app_label": "axes",
+    "model": "accessattempt"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 14,
+  "fields": {
+    "app_label": "axes",
+    "model": "accesslog"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 15,
+  "fields": {
+    "app_label": "axes",
+    "model": "accessfailurelog"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 16,
+  "fields": {
+    "app_label": "authtoken",
+    "model": "token"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 17,
+  "fields": {
+    "app_label": "authtoken",
+    "model": "tokenproxy"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "1xbi90p49lbjs1och4vfdh9lbqft1fcs",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQ6nH:9qh87zPEqKdX2Bk8z_eTDVYcVjx0y2CX84gO7OP59fw",
+    "expire_date": "2025-06-13T16:58:15.115Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "5so17ehasgg5odjwne8np0ua7ropxcbh",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uPobX:IAzI6nxDUz1TsApV3MhR65qug_8G2tMinRH871c0Uqw",
+    "expire_date": "2025-06-12T21:32:55.646Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "7pv791n8qfqmimdjwama02n420bh53cf",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQH4P:SKebnr69JPOZoBBJ01677C77s_gjtlrMxlhFkm0Rnh0",
+    "expire_date": "2025-06-14T03:56:37.834Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "7wku3qz94ewu6mlxmiraqjab3y1u3tmi",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uPc0Q:Hp_75HASuDkFaYi7UokT1C7T_f4LSrkBEAzA-BnkWxs",
+    "expire_date": "2025-06-12T08:05:46.686Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "9bqaohcu4598rd1vsh0b2qkxvstuljbw",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQCrU:bi6-soKA0Ogr6wuzIEnQBBZnWctcaPVuWA8VvxZ7YSQ",
+    "expire_date": "2025-06-13T23:27:00.420Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "9u2wdxohvoj6papphuxrl11hj12bgihx",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQGyC:O4q6HyS047k-ab-xKi2HBS9upX1uCSgYkbv7msHVsqE",
+    "expire_date": "2025-06-14T03:50:12.882Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "chyus9nyjluaesera8d5jpyxd86dmii5",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQIaS:kYcCcc9j6qTCcD76FLZBGF3BUbFCk7hL6UOZgCL4nFM",
+    "expire_date": "2025-06-14T05:33:48.810Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "esw8sxq3jh1tjfys3mflsgxb8nuhbkej",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQWtj:_1IrH90-omFZ5SLWj74-lSbM7TW6uqHYcFRhv7G6vt4",
+    "expire_date": "2025-06-14T20:50:39.487Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "fbn5ns6tdabguh55io9sw407t95zhhn8",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uPutj:go90pvh-yLeAv9fFF8onRTC9QGQs8q2VSR3FfJZUaiE",
+    "expire_date": "2025-06-13T04:16:07.050Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "iouz1jci3i6d8m22r9aqqvg3dds6ot0d",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQdby:AMNFRCJaefEnfPUjCAL6BdXotxAZtMs7XeWrUnT5BmU",
+    "expire_date": "2025-06-15T04:00:46.103Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "k4biech9gnm7i8eyi972wgajhc2vxlo5",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uPkd7:Ymbg9A8EQ8VuG3_WIZ5aI-On80gALXkPPq4tFgrLKmQ",
+    "expire_date": "2025-06-12T17:18:17.266Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "kbnux0ysr7yom1k335be9qzkik6x5o0i",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQvda:PqDnBVlrgJk4tZIrK3VYWkIv_k4qYPzG0NbNt6b0xwo",
+    "expire_date": "2025-06-15T23:15:38.848Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "kgjpm1a93h3j2hwv4okruxijvkwawgxp",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQZ3d:zStg7LBNJMee8XI0hieyz3HhFVHNvkF0VDZqaz3j2Mw",
+    "expire_date": "2025-06-14T23:09:01.051Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "l1gqnesurlgm98lsiqo2zmlsd13v7ptd",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQ8hb:lfPlxmAb3jEv8GPCVDWHmEGbAT08BYya1GucOiPYCBg",
+    "expire_date": "2025-06-13T19:00:31.039Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "lcbb3r5wghg0viutuax8mbg4nw2eeee1",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQqhW:FlNSWdjnpLmaC5JpettO34uXE-xhULvmrtC2x3c0SVE",
+    "expire_date": "2025-06-15T17:59:22.016Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "mhzwd7iaxn6gdw2be8i3811tr13cf6vd",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQVik:gU6xdyX-hVYhoOY_jubL96-V7NWfnlZNRDvDm7at6H0",
+    "expire_date": "2025-06-14T19:35:14.992Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "od3j72gdlafl7m8k2tgb25rrhs0qbe8t",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQFeF:6UznQ8uR5Wx6RQK4qi2gy5MA4dtUCpQMw6vvTxQHy4s",
+    "expire_date": "2025-06-14T02:25:31.672Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "or106dshauvctrjgp30e7e9bo9df930h",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uPnbW:dcV6PxnJOEKEGZrt65LORDQm8qym-rsDKZUVRRlcQ1c",
+    "expire_date": "2025-06-12T20:28:50.474Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "pp7no3unhfkqbsjcpdbzb0tudyzx3mh3",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQoiz:nnPXHOOAriOUt-gJz_QnL6T2akVPael46Cr54rgV8FU",
+    "expire_date": "2025-06-15T15:52:45.621Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "sljjaamcvxicgea0caf0latr8aycifa3",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQCtR:vmEdvsSFydmGJFmK8-c9vZY9sU1ZFS2Dr82fWw0H4J4",
+    "expire_date": "2025-06-13T23:29:01.928Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "t75rdxab44c7piikoy5b3kwx064moyok",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQJja:S0Uz4zbJdcrKOzdKWwq1JE1OTmjhpiccThXledASIxo",
+    "expire_date": "2025-06-14T06:47:18.451Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "uf47141tlvi31ervtimj5iqycckkx82k",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQY1e:aQV5NfdLQ0OZLt4B7OLmHkyXMVk3KbkziLP7EpLJwmU",
+    "expire_date": "2025-06-14T22:02:54.751Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "vk2ovx7l5iuhy78sgv3np7ptiuwy9f4z",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQf8B:MXWzqrGDwr1ahkMELqoMSwEW0vTwvKE1bgB6yAMnuFM",
+    "expire_date": "2025-06-15T05:38:07.922Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "xu5dt9ixsdc8zpyttz1wy7w0yv6yvely",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQf38:lfXcww3JnZPBDSY4DGd59594Sl6QiBeYwC4sMzdXNhs",
+    "expire_date": "2025-06-15T05:32:54.509Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "ykbtddg5apf3skezwoh33obfvq156x22",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uQSzj:7dv8Gaka8glD-7YXgWojFdpzt0v0RehZJkpucV-HBfY",
+    "expire_date": "2025-06-14T16:40:35.375Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "yniuqlsbyjvevqdyirbtc8wizzwjh1wh",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyEsUn48evcZCMsuUjU0Ke3J-O62SQ-azGm-b-YtYlqXGtfOcxxJXASI02-HKT-57YAeqd0nmae2zCPKXZEH7fI2Eb-uh_t3UFOv21oXrzRY63LBNHAmr7cAWg6AwSlg8mYAq5TLyttyJoMOCzplGEqw4vMF2103pg:1uPbmO:sWQ7-ri-22t6L383kRzfXP69oOOPFEIUOelbs-LMSXY",
+    "expire_date": "2025-06-12T07:51:16.416Z"
+  }
+},
+{
+  "model": "base.advancedalert",
+  "pk": 19,
+  "fields": {
+    "title": "Advanced Alert 1",
+    "site_name": "SCNF010",
+    "zipcode": "94704",
+    "model_type": "best",
+    "training_days": 2,
+    "retrain_frequency_days": 1,
+    "predict_target": "temperature",
+    "sensor_features": [
+      "conductivity",
+      "depth"
+    ],
+    "weather_features": [
+      "temp_c",
+      "humidity",
+      "wind_kph",
+      "precip_mm",
+      "cloud",
+      "pressure_mb"
+    ],
+    "threshold_upper": 5.0,
+    "threshold_lower": -5.0,
+    "hours_between_alerts": 360,
+    "email_list": "",
+    "text_list": "15308489599",
+    "active": true,
+    "reactivate_at": null,
+    "time_created": "2025-06-14T22:11:10.925Z",
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.advancedalert",
+  "pk": 20,
+  "fields": {
+    "title": "Advanced Alert 9",
+    "site_name": "SCNF010",
+    "zipcode": "94704",
+    "model_type": "best",
+    "training_days": 2,
+    "retrain_frequency_days": 1,
+    "predict_target": "temperature",
+    "sensor_features": [
+      "conductivity",
+      "depth"
+    ],
+    "weather_features": [
+      "humidity",
+      "wind_kph",
+      "precip_mm",
+      "cloud",
+      "pressure_mb"
+    ],
+    "threshold_upper": 5.0,
+    "threshold_lower": -5.0,
+    "hours_between_alerts": 360,
+    "email_list": "",
+    "text_list": "15308489599",
+    "active": true,
+    "reactivate_at": null,
+    "time_created": "2025-06-14T22:13:26.908Z",
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.advancedalert",
+  "pk": 21,
+  "fields": {
+    "title": "Advanced Alert 10",
+    "site_name": "SCNF010",
+    "zipcode": "94704",
+    "model_type": "best",
+    "training_days": 2,
+    "retrain_frequency_days": 1,
+    "predict_target": "temperature",
+    "sensor_features": [
+      "conductivity",
+      "depth"
+    ],
+    "weather_features": [
+      "temp_c",
+      "humidity",
+      "wind_kph",
+      "precip_mm",
+      "cloud",
+      "pressure_mb"
+    ],
+    "threshold_upper": 4.0,
+    "threshold_lower": -4.0,
+    "hours_between_alerts": 360,
+    "email_list": "",
+    "text_list": "1-530-848-9599",
+    "active": true,
+    "reactivate_at": null,
+    "time_created": "2025-06-14T22:29:28.049Z",
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.advancedalert",
+  "pk": 22,
+  "fields": {
+    "title": "Advanced Alert 11",
+    "site_name": "SCNF010",
+    "zipcode": "94704",
+    "model_type": "best",
+    "training_days": 2,
+    "retrain_frequency_days": 1,
+    "predict_target": "temperature",
+    "sensor_features": [
+      "conductivity",
+      "depth"
+    ],
+    "weather_features": [
+      "temp_c",
+      "humidity",
+      "wind_kph",
+      "precip_mm"
+    ],
+    "threshold_upper": 5.0,
+    "threshold_lower": -5.0,
+    "hours_between_alerts": 360,
+    "email_list": "",
+    "text_list": "1-530-848-9599",
+    "active": true,
+    "reactivate_at": null,
+    "time_created": "2025-06-14T22:33:59.242Z",
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.advancedalert",
+  "pk": 23,
+  "fields": {
+    "title": "Advanced Alert 12",
+    "site_name": "SCNF010",
+    "zipcode": "94704",
+    "model_type": "best",
+    "training_days": 2,
+    "retrain_frequency_days": 1,
+    "predict_target": "temperature",
+    "sensor_features": [
+      "conductivity",
+      "depth"
+    ],
+    "weather_features": [
+      "temp_c",
+      "humidity",
+      "wind_kph",
+      "precip_mm"
+    ],
+    "threshold_upper": 5.0,
+    "threshold_lower": -5.0,
+    "hours_between_alerts": 360,
+    "email_list": "",
+    "text_list": "1-530-848-9599",
+    "active": true,
+    "reactivate_at": null,
+    "time_created": "2025-06-14T22:46:35.215Z",
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.advancedalert",
+  "pk": 24,
+  "fields": {
+    "title": "Advanced Alert 13",
+    "site_name": "SCNF010",
+    "zipcode": "94704",
+    "model_type": "best",
+    "training_days": 2,
+    "retrain_frequency_days": 1,
+    "predict_target": "temperature",
+    "sensor_features": [
+      "conductivity",
+      "depth"
+    ],
+    "weather_features": [
+      "temp_c",
+      "humidity",
+      "wind_kph",
+      "precip_mm",
+      "cloud",
+      "pressure_mb"
+    ],
+    "threshold_upper": 6.0,
+    "threshold_lower": -6.0,
+    "hours_between_alerts": 360,
+    "email_list": "",
+    "text_list": "1-530-848-9599",
+    "active": true,
+    "reactivate_at": null,
+    "time_created": "2025-06-14T22:49:19.416Z",
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.advancedalert",
+  "pk": 25,
+  "fields": {
+    "title": "Advanced Alert 14",
+    "site_name": "SCNF010",
+    "zipcode": "94704",
+    "model_type": "best",
+    "training_days": 2,
+    "retrain_frequency_days": 1,
+    "predict_target": "temperature",
+    "sensor_features": [
+      "conductivity",
+      "depth"
+    ],
+    "weather_features": [
+      "temp_c",
+      "humidity",
+      "wind_kph",
+      "precip_mm"
+    ],
+    "threshold_upper": 6.0,
+    "threshold_lower": -6.0,
+    "hours_between_alerts": 360,
+    "email_list": "",
+    "text_list": "1-530-848-9599",
+    "active": true,
+    "reactivate_at": null,
+    "time_created": "2025-06-14T22:51:24.255Z",
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.advancedalert",
+  "pk": 26,
+  "fields": {
+    "title": "Advanced Alert 15",
+    "site_name": "SCNF010",
+    "zipcode": "94704",
+    "model_type": "best",
+    "training_days": 2,
+    "retrain_frequency_days": 1,
+    "predict_target": "temperature",
+    "sensor_features": [
+      "conductivity",
+      "depth"
+    ],
+    "weather_features": [
+      "temp_c",
+      "humidity",
+      "wind_kph"
+    ],
+    "threshold_upper": 5.0,
+    "threshold_lower": -5.0,
+    "hours_between_alerts": 360,
+    "email_list": "",
+    "text_list": "1-530-848-9599",
+    "active": true,
+    "reactivate_at": null,
+    "time_created": "2025-06-14T22:57:37.644Z",
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.advancedalert",
+  "pk": 27,
+  "fields": {
+    "title": "Test 0",
+    "site_name": "SCNF010",
+    "zipcode": "94704",
+    "model_type": "best",
+    "training_days": 2,
+    "retrain_frequency_days": 1,
+    "predict_target": "depth",
+    "sensor_features": [
+      "temperature",
+      "conductivity"
+    ],
+    "weather_features": [
+      "temp_c",
+      "humidity",
+      "wind_kph",
+      "precip_mm",
+      "cloud",
+      "pressure_mb"
+    ],
+    "threshold_upper": 1.0,
+    "threshold_lower": -1.0,
+    "hours_between_alerts": 630,
+    "email_list": "",
+    "text_list": "1-530-848-9599",
+    "active": true,
+    "reactivate_at": null,
+    "time_created": "2025-06-15T04:35:18.743Z",
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.advancedalert",
+  "pk": 28,
+  "fields": {
+    "title": "test 1",
+    "site_name": "SCNF010",
+    "zipcode": "94704",
+    "model_type": "GradientBoosting",
+    "training_days": 2,
+    "retrain_frequency_days": 1,
+    "predict_target": "temperature",
+    "sensor_features": [
+      "conductivity",
+      "depth"
+    ],
+    "weather_features": [
+      "precip_mm",
+      "cloud",
+      "pressure_mb"
+    ],
+    "threshold_upper": 0.0,
+    "threshold_lower": 0.0,
+    "hours_between_alerts": 420,
+    "email_list": "",
+    "text_list": "15308489599",
+    "active": false,
+    "reactivate_at": "2025-07-02T17:13:20Z",
+    "time_created": "2025-06-15T05:12:17.733Z",
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.sensordetails",
+  "pk": "Codornices",
+  "fields": {
+    "freq": 15,
+    "timezone": "UTC",
+    "data_source": "balance_hydro",
+    "source_url": "https://balancehydro.xioscada.com/public/pages/72",
+    "group": null,
+    "created_by": 1,
+    "time_created": "2025-06-15T15:54:51.171Z"
+  }
+},
+{
+  "model": "base.sensordetails",
+  "pk": "Oxford",
+  "fields": {
+    "freq": 15,
+    "timezone": "US/Pacific",
+    "data_source": "balance_hydro",
+    "source_url": "https://balancehydro.xioscada.com/public/pages/66",
+    "group": null,
+    "created_by": 1,
+    "time_created": "2025-06-15T15:54:06.245Z"
+  }
+},
+{
+  "model": "base.sensordetails",
+  "pk": "SCNF010",
+  "fields": {
+    "freq": 15,
+    "timezone": "US/Pacific",
+    "data_source": "monitor_my_watershed",
+    "source_url": null,
+    "group": null,
+    "created_by": 1,
+    "time_created": "2025-06-14T02:53:28.282Z"
+  }
+},
+{
+  "model": "base.sensordetails",
+  "pk": "University House",
+  "fields": {
+    "freq": 15,
+    "timezone": "US/Pacific",
+    "data_source": "balance_hydro",
+    "source_url": "https://balancehydro.xioscada.com/public/pages/4",
+    "group": null,
+    "created_by": 1,
+    "time_created": "2025-06-15T15:53:32.926Z"
+  }
+},
+{
+  "model": "base.sensordetails",
+  "pk": "north_fork_0",
+  "fields": {
+    "freq": 99999,
+    "timezone": "UTC",
+    "data_source": "monitor_my_watershed",
+    "source_url": null,
+    "group": null,
+    "created_by": 1,
+    "time_created": "2025-06-15T15:50:49.786Z"
+  }
+},
+{
+  "model": "base.sensordetails",
+  "pk": "south_fork_0",
+  "fields": {
+    "freq": 999999,
+    "timezone": "UTC",
+    "data_source": "monitor_my_watershed",
+    "source_url": null,
+    "group": null,
+    "created_by": 1,
+    "time_created": "2025-06-15T15:49:18.097Z"
+  }
+},
+{
+  "model": "base.sensordetails",
+  "pk": "south_fork_1",
+  "fields": {
+    "freq": 9999999,
+    "timezone": "UTC",
+    "data_source": "monitor_my_watershed",
+    "source_url": null,
+    "group": null,
+    "created_by": 1,
+    "time_created": "2025-06-15T15:49:37.303Z"
+  }
+},
+{
+  "model": "base.sensordetails",
+  "pk": "south_fork_2",
+  "fields": {
+    "freq": 9999999,
+    "timezone": "UTC",
+    "data_source": "monitor_my_watershed",
+    "source_url": null,
+    "group": null,
+    "created_by": 1,
+    "time_created": "2025-06-15T15:50:14.550Z"
+  }
+},
+{
+  "model": "base.sensordetails",
+  "pk": "south_fork_3",
+  "fields": {
+    "freq": 999999,
+    "timezone": "UTC",
+    "data_source": "monitor_my_watershed",
+    "source_url": null,
+    "group": null,
+    "created_by": 1,
+    "time_created": "2025-06-15T15:50:25.107Z"
+  }
+},
+{
+  "model": "base.staticthreshold",
+  "pk": 3,
+  "fields": {
+    "title": "static",
+    "city": "94704",
+    "site_code": "SCNF010",
+    "sensor_type": "temperature",
+    "upperbound": 60.0,
+    "lowerbound": 0.0,
+    "post_rain_pause": 0,
+    "pre_rain_pause": 0,
+    "minutes_between_consecutive_alerts": 240,
+    "time_created": "2025-06-14T18:38:07.494Z",
+    "email_list": "",
+    "text_list": "15308489599",
+    "active": true,
+    "reactivate_at": null,
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.staticthreshold",
+  "pk": 4,
+  "fields": {
+    "title": "static test",
+    "city": "94704",
+    "site_code": "SCNF010",
+    "sensor_type": "temperature",
+    "upperbound": 4.0,
+    "lowerbound": 0.0,
+    "post_rain_pause": 0,
+    "pre_rain_pause": 0,
+    "minutes_between_consecutive_alerts": 360,
+    "time_created": "2025-06-14T20:34:28.502Z",
+    "email_list": "",
+    "text_list": "15308489599",
+    "active": false,
+    "reactivate_at": "2025-06-15T20:35:01Z",
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.staticthreshold",
+  "pk": 5,
+  "fields": {
+    "title": "south test",
+    "city": "94704",
+    "site_code": "south_fork_0",
+    "sensor_type": "temperature",
+    "upperbound": 10.0,
+    "lowerbound": 0.0,
+    "post_rain_pause": 0,
+    "pre_rain_pause": 0,
+    "minutes_between_consecutive_alerts": 360,
+    "time_created": "2025-06-15T16:29:59.356Z",
+    "email_list": "",
+    "text_list": "1-530-848-9599",
+    "active": false,
+    "reactivate_at": "2025-06-15T22:30:21Z",
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.movingthreshold",
+  "pk": 2,
+  "fields": {
+    "title": "moving test",
+    "city": "94704",
+    "site_name": "SCNF010",
+    "stat_choice": "simple moving average",
+    "average_time": 34,
+    "sensor_type": "temperature",
+    "upperbound": 5.0,
+    "lowerbound": 5.0,
+    "post_rain_pause": 0,
+    "pre_rain_pause": 0,
+    "time_between_alerts": 240,
+    "time_created": "2025-06-14T20:35:47.297Z",
+    "email_list": "",
+    "text_list": "15308489599",
+    "active": true,
+    "reactivate_at": null,
+    "group": null,
+    "created_by": 1
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 1,
+  "fields": {
+    "timestamp": "2025-06-14T01:42:25.288Z",
+    "site": "south_fork_3",
+    "sensor": "temperature",
+    "event_type": "advanced_ml",
+    "value": 16.4,
+    "rain_pause": false,
+    "email_status": "success",
+    "sms_status": "failure",
+    "notes": "Alert triggered (advanced_ml).  SMS detail: failure_send_error.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 2,
+  "fields": {
+    "timestamp": "2025-06-14T01:42:25.371Z",
+    "site": "south_fork_3",
+    "sensor": "temperature",
+    "event_type": "advanced_ml",
+    "value": 16.4,
+    "rain_pause": false,
+    "email_status": "success",
+    "sms_status": "failure",
+    "notes": "Alert triggered (advanced_ml).  SMS detail: failure_send_error.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 3,
+  "fields": {
+    "timestamp": "2025-06-14T01:42:27.056Z",
+    "site": "south_fork_3",
+    "sensor": "temperature",
+    "event_type": "advanced_ml",
+    "value": 16.4,
+    "rain_pause": false,
+    "email_status": "success",
+    "sms_status": "failure",
+    "notes": "Alert triggered (advanced_ml).  SMS detail: failure_send_error.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 4,
+  "fields": {
+    "timestamp": "2025-06-14T01:45:19.775Z",
+    "site": "south_fork_3",
+    "sensor": "temperature",
+    "event_type": "advanced_ml",
+    "value": 16.4,
+    "rain_pause": false,
+    "email_status": "success",
+    "sms_status": "failure",
+    "notes": "Alert triggered (advanced_ml).  SMS detail: failure_send_error.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 5,
+  "fields": {
+    "timestamp": "2025-06-14T02:01:34.071Z",
+    "site": "south_fork_3",
+    "sensor": "conductivity",
+    "event_type": "advanced_ml",
+    "value": 508.2,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (advanced_ml). Email: skipped_no_recipients.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 6,
+  "fields": {
+    "timestamp": "2025-06-14T03:55:46.310Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "static",
+    "value": 22.4,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (static). Email: skipped_no_recipients.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 7,
+  "fields": {
+    "timestamp": "2025-06-14T03:56:11.659Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "static",
+    "value": 22.4,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (static). Email: skipped_no_recipients.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 8,
+  "fields": {
+    "timestamp": "2025-06-14T03:56:36.916Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "static",
+    "value": 22.4,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (static). Email: skipped_no_recipients.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 9,
+  "fields": {
+    "timestamp": "2025-06-14T03:57:02.446Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "static",
+    "value": 22.4,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (static). Email: skipped_no_recipients.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 10,
+  "fields": {
+    "timestamp": "2025-06-14T03:57:27.976Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "static",
+    "value": 22.4,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (static). Email: skipped_no_recipients.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 11,
+  "fields": {
+    "timestamp": "2025-06-14T03:57:53.513Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "static",
+    "value": 22.4,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (static). Email: skipped_no_recipients.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 12,
+  "fields": {
+    "timestamp": "2025-06-14T04:06:56.852Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "static",
+    "value": 22.4,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (static). Email: skipped_no_recipients.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 13,
+  "fields": {
+    "timestamp": "2025-06-14T04:07:19.604Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "static",
+    "value": 22.4,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (static). Email: skipped_no_recipients.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 14,
+  "fields": {
+    "timestamp": "2025-06-14T04:07:44.940Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "static",
+    "value": 22.4,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (static). Email: skipped_no_recipients.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 15,
+  "fields": {
+    "timestamp": "2025-06-14T04:08:10.484Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "static",
+    "value": 22.4,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (static). Email: skipped_no_recipients.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 16,
+  "fields": {
+    "timestamp": "2025-06-14T04:24:38.027Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "static",
+    "value": 21.8,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (static). Email: skipped_no_recipients.",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 17,
+  "fields": {
+    "timestamp": "2025-06-14T04:58:38.129Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "ml_processing_error",
+    "value": 0.0,
+    "rain_pause": false,
+    "email_status": "N/A",
+    "sms_status": "N/A",
+    "notes": "ML alert processing failed for rule 8: the JSON object must be str, bytes or bytearray, not list",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 18,
+  "fields": {
+    "timestamp": "2025-06-14T05:35:29.155Z",
+    "site": "scnf010",
+    "sensor": "temperature",
+    "event_type": "ml_processing_error",
+    "value": 0.0,
+    "rain_pause": false,
+    "email_status": "N/A",
+    "sms_status": "N/A",
+    "notes": "ML alert processing failed for rule 8: 'SensorDetails' object has no attribute 'zipcode'",
+    "group": null,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 19,
+  "fields": {
+    "timestamp": "2025-06-14T21:30:10.239Z",
+    "site": "SCNF010",
+    "sensor": "temperature",
+    "event_type": "advanced",
+    "value": 21.8,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (advanced). Email: skipped_no_recipients.",
+    "group": 4,
+    "created_by": null
+  }
+},
+{
+  "model": "base.alertevent",
+  "pk": 20,
+  "fields": {
+    "timestamp": "2025-06-15T05:13:21.209Z",
+    "site": "SCNF010",
+    "sensor": "temperature",
+    "event_type": "advanced",
+    "value": 21.8,
+    "rain_pause": false,
+    "email_status": "failure",
+    "sms_status": "success",
+    "notes": "Alert triggered (advanced). Email: skipped_no_recipients.",
+    "group": 4,
+    "created_by": null
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 1,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-12T06:51:16.407Z",
+    "logout_time": null,
+    "session_hash": "fdf756ba5b2563c8d40ac425db789ee611f33fb6c93dcd57aa58e65f17903442"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 2,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-12T07:05:46.678Z",
+    "logout_time": null,
+    "session_hash": "0b0c3e0453f2a5d1a738366eb3370c2c46a68c9e815c623d9112d06fad393efe"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 3,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-12T16:18:17.254Z",
+    "logout_time": null,
+    "session_hash": "833e3a8fc26e0bc9f7caff7d02bb5479742a408422ef5e053f1b8d2947614a60"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 4,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-12T19:28:50.467Z",
+    "logout_time": null,
+    "session_hash": "972366dcbfcbc851a7d23635ac38f9ceb72cd6e005e55b66f69bb785e917a804"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 5,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-12T20:32:55.634Z",
+    "logout_time": null,
+    "session_hash": "29a3ae5a192e2c162dbaa5a7d536908d67db071c38ce850d463ba2818d7668d9"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 6,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-13T03:16:07.039Z",
+    "logout_time": null,
+    "session_hash": "b4855f731a2420fabe73ba30e088f895f47511b90d1aa0e4e767c21a20bb02d2"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 7,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-13T15:58:15.025Z",
+    "logout_time": null,
+    "session_hash": "5933d5f4b2ee409f1283195849262d0585be562d51b1ebad988b6a3565e089ab"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 8,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-13T18:00:31.029Z",
+    "logout_time": null,
+    "session_hash": "a1d9fc6b23a930716c6061c0cf6a3b994b3097b77afa52426f0f8edf4ab37b2b"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 9,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-13T22:27:00.409Z",
+    "logout_time": null,
+    "session_hash": "d3714705f89cd06d9630392b3de2c84e8694de3deb81ba684a77f910ec98f229"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 10,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-13T22:29:01.919Z",
+    "logout_time": null,
+    "session_hash": "a073a438db693e44b2a7d32973e286eff9922a0cbee63dcf3b3a4c756d74d97d"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 11,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-14T01:25:31.650Z",
+    "logout_time": null,
+    "session_hash": "dd60b2e1281304e9cb3ee6759b33d5b2ba9b41dc1d098a9c8f50dc151dfc0e4a"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 12,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-14T02:50:12.873Z",
+    "logout_time": null,
+    "session_hash": "f34aae0fc9b555c33b7371565b3302545d3af5c0deed46a624a19a0afd7fd02f"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 13,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-14T02:56:37.826Z",
+    "logout_time": null,
+    "session_hash": "f23c3e6aced1e1da9049a0c1257b39fa81cd3c0b1a5f14c1b1b83f5294a2ca6d"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 14,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-14T04:33:48.797Z",
+    "logout_time": null,
+    "session_hash": "7daaa11d2363b8c54d1ab844bb88d12f2a04758892103f57ff466ddbc76d224f"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 15,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-14T05:47:18.440Z",
+    "logout_time": null,
+    "session_hash": "3f8eecb8fe91c4818e6fefd8d9aef706197caaaeaff4eabcfaf530c36c26f23a"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 16,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-14T15:40:35.367Z",
+    "logout_time": null,
+    "session_hash": "5294bd72138ecf54b4d27422760678f6efefd559c85a71930b72a2edbf7392f4"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 17,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-14T18:35:14.964Z",
+    "logout_time": null,
+    "session_hash": "ce794047a5774eb27e770287edb15646b8a51ef3329b3bf6b3341b42f2a54d8f"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 18,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-14T19:50:39.478Z",
+    "logout_time": null,
+    "session_hash": "324564793dfb6d4a94d982e9308263ac941a606b8f25a3411891dea328ffafb7"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 19,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-14T21:02:54.742Z",
+    "logout_time": null,
+    "session_hash": "0ade1297ef7fdd52cfcd37f31df96888eafade867a9845e50e0f97db6453e8e8"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 20,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-14T22:09:01.044Z",
+    "logout_time": null,
+    "session_hash": "453e23aa78a104b852fc6b79ac549ee431091669dbf35af3831f610dc1ce10f9"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 21,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T03:00:46.094Z",
+    "logout_time": null,
+    "session_hash": "da292693767e648802c3dcc49f613f25e5dc5e1393f59e7bbbfb137b5b35e9d8"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 22,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T04:32:54.501Z",
+    "logout_time": null,
+    "session_hash": "17b6d481ddba479bf7c78e29092da61ff3487cf723fe26a780922f82915ebe26"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 23,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T04:38:07.917Z",
+    "logout_time": null,
+    "session_hash": "eacf5681751c22320b8fd1a20746b5986ffafaf37bf7e08fb19e8a0fc99550c3"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 24,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T14:52:45.601Z",
+    "logout_time": null,
+    "session_hash": "c11b9f793a869e20a576219fe3cab185a102085f0df57c68ec503a62de02e603"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 25,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T15:48:59.223Z",
+    "logout_time": "2025-06-15T16:26:50.255Z",
+    "session_hash": "e1a669f4068bdb4d4fbcf68a735091756fdc18e3fca4b3453db9c06bc9ef90a8"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 26,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T16:26:56.614Z",
+    "logout_time": "2025-06-15T16:26:58.182Z",
+    "session_hash": "4bc7bc6a50ee97b7aff6f25a3191ab62caa86e96d3458d5cfaafbc5deeb1a374"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 27,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T16:27:02.583Z",
+    "logout_time": "2025-06-15T16:37:31.555Z",
+    "session_hash": "c0f7d8a93d879d6cef13b633214bfd629f43be72a1c0b4fcf1ded4249cdf44b0"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 28,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T16:37:36.057Z",
+    "logout_time": "2025-06-15T16:37:37.850Z",
+    "session_hash": "a66341369b435eef8bb83e7d69b98fe6552c28f436bb3e271deb8fb28af8f3a9"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 29,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T16:37:55.990Z",
+    "logout_time": "2025-06-15T16:44:30.254Z",
+    "session_hash": "bab758ca6b5e591efd40cd69eff748ec728ec581f3ed8cc7513abbb315609a3a"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 30,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T16:44:35.260Z",
+    "logout_time": "2025-06-15T16:50:52.495Z",
+    "session_hash": "9dd81e34e0975bd32742063e5a78ab6270c5eab07ce6082db1efe04c5d79c2c2"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 31,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T16:51:23.221Z",
+    "logout_time": "2025-06-15T16:51:29.012Z",
+    "session_hash": "d7526ce1fc538f51530b9de2bbb132d1251489b44b7059cf4261c23d65e0c0e4"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 32,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T16:51:33.248Z",
+    "logout_time": "2025-06-15T16:51:35.488Z",
+    "session_hash": "23f0c0f2670cf4cab9c7acf98df8259d96e876dcfb0dfa2c5398f28d2f557e69"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 33,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T16:51:52.266Z",
+    "logout_time": "2025-06-15T16:59:17.915Z",
+    "session_hash": "9e6338f18cb52bb6caba1fa1295aa96a38f1312747f19acf3db14646faac0f67"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 34,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T16:59:22.001Z",
+    "logout_time": null,
+    "session_hash": "8e724ee68a4c2ca03bf9d24a4c771b100bb209781d400214a6cab7c550bbbb30"
+  }
+},
+{
+  "model": "axes.accesslog",
+  "pk": 35,
+  "fields": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "ip_address": null,
+    "username": "marbles",
+    "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "path_info": "/login/",
+    "attempt_time": "2025-06-15T22:15:38.834Z",
+    "logout_time": null,
+    "session_hash": "8295cb692daf491077d3acf158187aaa13df2a2cd7099fd3a9b713117e7d2adb"
+  }
+},
+{
+  "model": "authtoken.token",
+  "pk": "ff93f0ee0c1e87c459cf3f17ba2170c3f09fdbbb",
+  "fields": {
+    "user": 1,
+    "created": "2025-06-12T19:33:03.307Z"
+  }
+}
+]

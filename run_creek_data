@@ -1,0 +1,9 @@
+#!/bin/bash -e
+
+# Activate the virtual environment for the creek data project
+#. ~/notifications_frontend/venv/bin/activate
+
+. ~/miniconda3/bin/activate venv
+# Run the get_creek_data.py script with the correct Python interpreter from the virtual environment
+python ~/notifications_frontend/get_creek_data.py
+

@@ -1,0 +1,7 @@
+#!/bin/bash -e
+# Activate the virtual environment
+#source /home/s/sc/scmg/notifications_frontend/venv/bin/activate
+source /home/s/sc/scmg/miniconda3/bin/activate venv
+# Run the email_alerts.py script
+python /home/s/sc/scmg/notifications_frontend/email_alerts.py
+
